@@ -182,7 +182,7 @@
         document.querySelector("#change-language").focus();
       }
     };
-    footer.innerHTML='<span>'+t("footer")+'</span><a href="guides/staff.html">'+t("staffGuide")+'</a>';
+    footer.textContent = t("footer");
   }
   function head(title,description="") {
     return '<div class="page-head">'+back()+'<h1 class="page-title">'+t(title)+'</h1>'+(description?'<p class="intro">'+t(description)+'</p>':"")+'</div>';
